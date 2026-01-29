@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodePlatform - Coding Problems</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Monaco Loader -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.45.0/min/vs/loader.min.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="navbar-content">
+      <h1 class="logo">CodePlatform</h1>
+      <div class="auth-buttons">
+        <button class="btn-login">Login</button>
+        <button class="btn-register">Register</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="main-container">
+    <!-- LEFT: Problems List -->
+    <div id="problems-panel">
+      <div class="panel-header">
+        <h2>Problems</h2>
+        <input type="text" id="search-problems" placeholder="Search problems..." class="search-input" />
+      </div>
+      <ul id="problems-list" class="problems-list"></ul>
+    </div>
+
+    <!-- MIDDLE: Problem Description -->
+    <div id="description-panel">
+      <div class="description-content">
+        <h2 id="problem-title">Select a problem</h2>
+        <div id="problem-description" class="description-text"></div>
+        <div id="test-cases" class="test-cases-section"></div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Code Editor & Results -->
+    <div id="editor-panel">
+      <div class="editor-header">
+        <div class="language-selector">
+          <label for="language">Language:</label>
+          <select id="language">
+            <option value="python">Python 3.8.1</option>
+            <option value="cpp">C++ (GCC 9.2.0)</option>
+            <option value="c">C (GCC 9.2.0)</option>
+            <option value="java">Java (OpenJDK 13)</option>
+            <option value="javascript">JavaScript (Node.js 12)</option>
+            <option value="csharp">C# (Mono 6.6)</option>
+            <option value="go">Go (1.13.5)</option>
+            <option value="rust">Rust (1.40.0)</option>
+            <option value="ruby">Ruby (2.7.0)</option>
+            <option value="php">PHP (7.4.1)</option>
+            <option value="bash">Bash (5.0.0)</option>
+            <option value="typescript">TypeScript (3.7.4)</option>
+          </select>
+        </div>
+        <div class="action-buttons">
+          <button id="run-btn" class="btn-run">Run Code</button>
+          <button id="submit-btn" class="btn-submit">Submit</button>
+        </div>
+      </div>
+
+      <!-- Monaco Editor -->
+      <div id="editor" class="monaco-editor-container"></div>
+
+      <!-- Custom Input -->
+      <div class="custom-input-section">
+        <label>Custom input (for Run Code):</label>
+        <textarea id="custom-input" placeholder="Enter custom input here..."></textarea>
+      </div>
+
+      <!-- Results -->
+      <div class="results-section">
+        <h3>Results</h3>
+        <div id="status-box" class="status-box"></div>
+        <div id="output-box" class="output-box">
+          <label>Output:</label>
+          <pre id="output">No output</pre>
+        </div>
+        <div id="stats-box" class="stats-box"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

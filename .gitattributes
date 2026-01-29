@@ -1,0 +1,28 @@
+﻿# Auto detect text files and normalize line endings to LF
+* text=auto
+
+# Shell scripts - always use LF
+*.sh text eol=lf
+
+# Windows scripts - use CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Git files - use LF
+.gitattributes text eol=lf
+.gitignore text eol=lf
+
+# Source code - use LF
+*.go text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.sql text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
