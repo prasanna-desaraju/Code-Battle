@@ -1,7 +1,7 @@
 // Change this to your actual backend URL (update when deploying)
 // Local: "http://localhost:8080"
 // Production: "http://your_droplet_ip:8080" or "https://your_domain"
-const API_BASE = "http://localhost:8080";
+const API_BASE = "http://206.189.135.128:8080";
 
 // GET request
 async function apiGet(path) {
